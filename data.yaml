@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: test/images
+
+nc: 4
+names: ['Pen', 'backpack', 'bagpack', 'person']
+
+roboflow:
+  workspace: haqs-workspace
+  project: classroom-tools0
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/haqs-workspace/classroom-tools0/dataset/1
